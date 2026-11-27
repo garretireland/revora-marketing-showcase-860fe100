@@ -4,4 +4,12 @@
 /case-studies   /#operator      301
 /contact        /#book          301
 
+# Branded campaign tracking links -- Facebook community acquisition
+# campaign. 302 (temporary) since these are campaign-scoped, not a
+# permanent URL change; must stay above the SPA fallback below or the
+# fallback's /* match would intercept them first.
+/r/tr   /?utm_source=facebook&utm_medium=organic_social&utm_campaign=community_acquisition&utm_content=toronto_roofers_01   302
+/r/tgc  /?utm_source=facebook&utm_medium=organic_social&utm_campaign=community_acquisition&utm_content=toronto_gta_construction_02   302
+/r/osb  /?utm_source=facebook&utm_medium=organic_social&utm_campaign=community_acquisition&utm_content=ontario_small_business_03   302
+
 /*  /index.html  200
